@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " P ",
+  "GBG",
+  " I "
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:blaze_powder"
+  },
+  "G": {
+   "item": "minecraft:glowstone_dust"
+  },
+  "B": {
+   "item": "minecraft:glass_bottle"
+  },
+  "I": {
+   "item": "minecraft:gold_ingot"
+  }
+ },
+ "result": {
+  "item": "aureon:solar_syringe"
+ }
+}

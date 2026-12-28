@@ -1,0 +1,130 @@
+{
+ "ultimate_voice": {
+  "sounds": [
+   {
+    "name": "aureon:i_can_do_more",
+    "stream": true
+   }
+  ]
+ },
+ "boom": {
+  "sounds": [
+   "aureon:boom"
+  ]
+ },
+ "charge": {
+  "sounds": [
+   "aureon:charge"
+  ]
+ },
+ "burst": {
+  "sounds": [
+   "aureon:burst"
+  ]
+ },
+ "beam": {
+  "sounds": [
+   "aureon:beam"
+  ]
+ },
+ "flare": {
+  "sounds": [
+   "aureon:flare"
+  ]
+ },
+ "grip": {
+  "sounds": [
+   "aureon:grip"
+  ]
+ },
+ "eclipse": {
+  "sounds": [
+   "aureon:eclipse"
+  ]
+ },
+ "shadow": {
+  "sounds": [
+   "aureon:shadow"
+  ]
+ },
+ "syringe": {
+  "sounds": [
+   "aureon:syringe"
+  ]
+ },
+ "ascend": {
+  "sounds": [
+   "aureon:ascend"
+  ]
+ },
+ "blast": {
+  "sounds": [
+   "aureon:blast1",
+   "aureon:blast2",
+   "aureon:blast3"
+  ]
+ },
+ "laser": {
+  "sounds": [
+   {
+    "name": "aureon:laser",
+    "stream": true
+   }
+  ]
+ },
+ "eclipse_voice": {
+  "sounds": [
+   {
+    "name": "aureon:eclipse_voice",
+    "stream": true
+   }
+  ]
+ },
+ "shadowed": {
+  "sounds": [
+   "aureon:shadowed"
+  ]
+ },
+ "eclipse_point_voice": {
+  "sounds": [
+   {
+    "name": "aureon:eclipse_point_voice",
+    "stream": true
+   }
+  ]
+ },
+ "eclipse_point_voice_2": {
+  "sounds": [
+   {
+    "name": "aureon:eclipse_point_voice_2",
+    "stream": true
+   }
+  ]
+ },
+ "eclipse_darkness_voice": {
+  "sounds": [
+   {
+    "name": "aureon:eclipse_darkness_voice",
+    "stream": true
+   }
+  ]
+ },
+ "eclipse_nightmare_voice": {
+  "sounds": [
+   {
+    "name": "aureon:eclipse_nightmare_voice",
+    "stream": true
+   }
+  ]
+ },
+ "powerup": {
+  "sounds": [
+   "aureon:powerup"
+  ]
+ },
+ "powerup_ult": {
+  "sounds": [
+   "aureon:powerup_ult"
+  ]
+ }
+}
