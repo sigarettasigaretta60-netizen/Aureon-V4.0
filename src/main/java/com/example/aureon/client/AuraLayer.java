@@ -22,6 +22,7 @@ public class AuraLayer extends RenderLayer<AbstractClientPlayer, PlayerModel<Abs
     private static final ResourceLocation EYES = new ResourceLocation(Aureon.ID, "textures/eyes.png");
 
     private static final ResourceLocation SUIT = new ResourceLocation(Aureon.ID, "textures/suit.png");
+    private static boolean drawingArm;
 
     /** La tuta compare quando hai i poteri, tranne nell'Eclissi. */
     static boolean suited(AbstractClientPlayer p) {
