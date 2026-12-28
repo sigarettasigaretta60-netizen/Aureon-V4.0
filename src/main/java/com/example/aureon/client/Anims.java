@@ -462,7 +462,7 @@ public class Anims {
         Player p = Minecraft.getInstance().player;
         if (p == null) return;
         fovBoost += ((supersonic(p) ? 22 : 0) - fovBoost) * 0.08;
-        if (fovBoost > 0.1) e.setFOV(e.getFOV() + fovBoost);
-        if (ClientEvents.me != null) e.setFOV(e.getFOV() + ClientEvents.kick(e.getPartialTick()));
+        if (fovBoost > 0.1) e.setFOV((float) (e.getFOV() + fovBoost));
+        if (ClientEvents.me != null) e.setFOV(e.getFOV() + ClientEvents.kick((float) e.getPartialTick()));
     }
 }
